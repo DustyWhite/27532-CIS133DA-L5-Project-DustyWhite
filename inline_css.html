@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!--
+        Course Name: CIS133DA
+        Section: 27532
+        Lesson: 5
+    -->
+    <title>Dusty's Inline CSS Page</title>
+    <meta name="author" content="Dusty White">
+    <meta name="keywords" content="HTML, CSS, inline CSS, font families, color methods, web design">
+    <meta name="description" content="A demonstration page showing how to apply inline CSS styles for fonts, colors, and alignment.">
+</head>
+<body>
+    <header style="text-align: center;">
+        <!-- If the first font listed (Georgia) is not available to the end user, the browser will fall back to the next font in the list, 'Times New Roman', and if that is unavailable, to the generic serif font family. -->
+        <h1 style="color: #1a5fb4; font-size: 32px; font-family: Georgia, 'Times New Roman', serif;">Applying Inline CSS</h1>
+        <!-- There are three types of values that can be used with the font-weight property: keyword values (such as normal and bold), relative keyword values (lighter and bolder), and numeric values (100 through 900). Global values like inherit, initial, and unset can also be used. -->
+        <p style="font-weight: bold;"><i lang="la">"Astra inclinant, non necessitant."</i> — attributed to Thomas Aquinas</p>
+        <!--
+        <nav>
+            <a href="#">Placeholder Link</a>
+        </nav>
+        -->
+    </header>
+    <main>
+        <h2 style="color: navy;">Generic Font Families</h2>
+        <p style="font: 1.2em Arial, Helvetica, sans-serif;">Generic font families describe the overall look of a typeface when a specific font may not be available. Serif fonts have small decorative strokes or flags at the ends of letters, sans-serif fonts are clean without those strokes, monospace fonts give every character equal width, cursive fonts resemble handwriting, and fantasy fonts are decorative display styles.</p>
+
+        <h2 style="color: rgb(178, 34, 34);">Specifying Color on the Web</h2>
+        <p style="font: italic 18px 'Courier New', Courier, monospace;">Color can be indicated in CSS using several methods, including predefined color names like navy or tomato, hexadecimal codes like #1a5fb4, RGB or RGBA values like rgb(178, 34, 34), HSL/HSLA values, and modern functional notations. Each method lets a designer control hue, saturation, lightness, and sometimes transparency.</p>
+    </main>
+    <footer style="text-align: right;">
+        <p><small>Copyright by Dusty White &copy; 2026</small></p>
+    </footer>
+</body>
+</html>
